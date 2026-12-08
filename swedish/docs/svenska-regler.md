@@ -379,4 +379,3 @@ Källor: [Språkrådet, Myndigheternas skrivregler, avsnitt 6.1](https://sprakoc
 ## Vad som återstår att undersöka
 
 Ljudenlig stavning och dess undantag (sj-, tj-, j- och ng-ljud), starka verb, particip, adjektivkomparation, numerus- och genusvariation, prepositionsbruk, finlandssvensk standardsvenska, dialekter, historiska stavningar och större namn- och fackordsmängder behöver egna undersökningar. För uttalsberoende regler krävs uttals- eller lexikala uppgifter; de kan inte säkert härledas ur bokstavsföljden ensam.
-

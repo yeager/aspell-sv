@@ -1,4 +1,7 @@
-aspell-sv (2026.09.21~rc3-1) unstable; urgency=medium
+aspell-sv (2026.11.23~rc1-1) unstable; urgency=medium
+
+  * Refresh the exported Swedish dictionary from hunspell-sv 2abdb04.
+  * Update source hashes and verify the expanded word list.
 
   * Adopt Sprakradet as the authority for Swedish language and writing rules.
   * Validate source evidence and separate context advice from spelling tests.

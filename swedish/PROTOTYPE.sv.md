@@ -1,7 +1,7 @@
 # Svensk Aspell – lokal konverteringsprototyp
 
 Hunspell-ordlistan kan användas för att utöka Aspells svenska ordbok.
-Den här prototypen innehåller **943 340 ordformer**, varav **823 768** saknas
+Den här prototypen innehåller **943 439 ordformer**, varav **823 867** saknas
 som explicita poster i Aspell-paketet från 2004. Det är antal ordformer,
 inte antal grundord eller ett mått på språklig kvalitet.
 
@@ -9,7 +9,7 @@ inte antal grundord eller ett mått på språklig kvalitet.
 
 - Aspell: https://ftp.gnu.org/gnu/aspell/dict/sv/aspell-sv-0.51-0.tar.bz2
 - Hunspell: https://github.com/yeager/hunspell-sv
-- Hunspell-källrevision: `6cd0c2d1796f97ac260011a9859ce89926f20eb8`.
+- Hunspell-källrevision: `2abdb04a587a0a8f32ed64c39e20bd21c9e6c8`.
 - Aspell 0.60.8.2 och systemets libhunspell 1.7 användes lokalt.
 
 `convert.py` läser huvudordlistan och genererar dess enkla suffixformer.
@@ -53,7 +53,7 @@ Kör `python3 tools/validate.py /path/to/hunspell-sv .` för att upprepa valider
   `översätning` och `säkerhett`. Korrekt sammansatta ord som inte finns bland
   de exporterade formerna kan därför flaggas som fel. Detta är ett medvetet
   val för att undvika fri sammansättnings falska godkännanden.
-- Aspells gamla svenska ISO-8859-1-alfabet används. 4 379 förenade kandidater
+- Aspells gamla svenska ISO-8859-1-alfabet används. 4 380 förenade kandidater
   uteslöts på grund av tecken eller format; alla finns i `excluded.txt`.
 - NOSUGGEST och andra specialflaggor har inte fullständiga Aspell-motsvarigheter
   i exporten. En äldre Aspell-post kan finnas kvar även om en Hunspell-post

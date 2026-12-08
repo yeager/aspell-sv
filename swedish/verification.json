@@ -265,11 +265,11 @@
       "stderr": ""
     }
   },
-  "compiled_forms_verified": 943340,
+  "compiled_forms_verified": 943439,
   "affix_rule_counts": "both affix files match their headers",
   "sha256": {
-    "sv.wl": "e93d9be22ee83f4ab4584bf23d3b0aa71ac2af7022c6dbf54a183dc25541a5c4",
-    "sv.rws": "1c2ce2e1a84e7274d4a38284f09244835e1d00d605f26313bed243a98f9bf2a1",
+    "sv.wl": "160741b4d31192ab418eaecaf0ec693fa4e21cff6ffb30e419b38b3b21e5b1eb",
+    "sv.rws": "4bf9927e0fcb96dbd9995c92d839838646879f4534d67b10c24007a058bc613e",
     "sv.dat": "dc416ad0d6c0401d425aac9e07de6bcb6b1b773d95893c961c2cd726d8dd60a1"
   }
 }

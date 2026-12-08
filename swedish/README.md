@@ -1,13 +1,13 @@
 # Swedish Aspell dictionary preview
 
-This directory is a standalone dictionary distribution. The parent repository
-is a fork of GNU Aspell; dictionary releases use the system Aspell engine.
+This directory contains a standalone Swedish dictionary distribution for Aspell.
+It uses the system Aspell engine without modifying the engine itself.
 
-The list contains 943,340 explicit forms from aspell-sv-0.51-0 and the pinned
+The list contains 943,439 explicit forms from aspell-sv-0.51-0 and the pinned
 hunspell-sv revision recorded in stats.json. Free compound joining is disabled
 because it accepted known misspellings. Valid unseen compounds can therefore
 be rejected; this preview is not equivalent to Hunspell's compound grammar.
-4,379 candidates were excluded for character/format reasons.
+4,380 candidates were excluded for character/format reasons.
 
 ## Build and test
 
@@ -27,7 +27,7 @@ installation and is Architecture: all.
 
 Obtain https://ftp.gnu.org/gnu/aspell/dict/sv/aspell-sv-0.51-0.tar.bz2 and
 https://github.com/yeager/hunspell-sv at commit
-6cd0c2d1796f97ac260011a9859ce89926f20eb8. Verify source-sha256.json, unpack,
+2abdb04a587a0a8f32ed64c39e20bd21c9e6c8fd. Verify source-sha256.json, unpack,
 and run:
 
     python3 tools/convert.py /path/to/hunspell-sv /path/to/aspell-sv-0.51-0 /tmp/converted
@@ -44,7 +44,7 @@ Debian/Ubuntu: `dpkg-buildpackage -b -us -uc` with debhelper-compat 13,
 dictionaries-common-dev, aspell, make and Python 3 installed.
 
 RPM/Fedora: use packaging/rpm/aspell-sv.spec with a tarball of this directory
-named aspell-sv-2026.09.21.tar.gz. The native-architecture RPM depends on
+named aspell-sv-2026.11.23.tar.gz. The native-architecture RPM depends on
 Aspell and installs in its dictionary directory. An SRPM permits other
 architectures to rebuild the same source.
 
@@ -88,8 +88,8 @@ source pin. `make check` validates the catalogue, corrections and context/word
 boundary offline. These checks do not replace review of the source wording.
 
 The rule catalogue, language policy, examples and policy validator are copied
-from [hunspell-sv at 3d33b05](https://github.com/yeager/hunspell-sv/tree/3d33b05d6c833da3c6f26c0bb33550250ac9c7ee);
-the lexical source pin above remains unchanged.
+from [hunspell-sv at 2abdb04](https://github.com/yeager/hunspell-sv/tree/2abdb04a587a0a8f32ed64c39e20bd21c9e6c8fd).
+The lexical-corrections.json source remains unchanged.
 
 Package checks use libaspell directly for 201 accepted and 49 rejected whole
 words, the 187 sourced word cases, and compare every compiled form with sv.wl.

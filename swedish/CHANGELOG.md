@@ -1,5 +1,11 @@
 # Changes
 
+## 2026.11.23-rc1
+
+- Refresh the Aspell word list from hunspell-sv at 2abdb04.
+- Add reviewed Swedish words and update the reproducible source checksums.
+- Validate 943,439 exported forms; exclude 4,380 candidates for character or format reasons.
+
 ## 2026.09.21-rc3
 
 - Adopt Språkrådet as the primary authority for language and writing rules.

@@ -5007,6 +5007,7 @@ CSN
 CSN:s
 CSR
 CSS
+CTA
 CTBT
 CTH
 CUF
@@ -6293,6 +6294,8 @@ Disneylåten
 Disneylåtens
 Disneylåts
 Disneys
+DisplayID
+DisplayID-avsnitt
 Disraeli
 Disraelis
 Dixon
@@ -6672,6 +6675,8 @@ ECB
 ECB:s
 ECT
 ECTS
+EDID
+EDID-informationen
 EEG
 EES
 EF
@@ -10940,6 +10945,7 @@ HBK:s
 HBO
 HD
 HD:s
+HDR
 HIF
 HIF:are
 HIF:aren
@@ -13656,6 +13662,8 @@ IDG:s
 IE
 IF
 IF:s
+IFC
+IFC-egenskaper
 IFK
 IFK:are
 IFK:aren
@@ -18216,6 +18224,7 @@ Liaredsbos
 Lias
 Liatorp
 Liatorps
+LibCACA
 Libanon
 Libanons
 Libby
@@ -19688,6 +19697,8 @@ MFF:arna
 MFF:arnas
 MFF:s
 MHz
+MIDI
+MIDI-drivrutin
 MIF
 MIF:s
 MKB
@@ -24629,6 +24640,8 @@ Pinochet
 Pinochets
 Pinterest
 Pinterests
+PipeWire
+PipeWire-drivrutin
 Piper
 Pipers
 Piperskärr
@@ -25452,6 +25465,7 @@ Resarö
 Resarös
 Resele
 Reseles
+RetroAchievements
 Returpack
 Returpacks
 Reunion
@@ -31064,6 +31078,7 @@ TCO:s
 TEI
 TFF
 TFF:s
+TM-förslag
 TRIPS
 TT
 TT:s
@@ -39636,6 +39651,7 @@ adressrymdsbegränsning
 adressrymdskvalificerare
 adressrymdspekare
 adressspårningsinställningar
+adressspårningsverktyg
 adresstyrning
 adressuppslagning
 adressuträkning
@@ -58928,6 +58944,7 @@ applådåskor
 applådåskorna
 applådåskornas
 applådåskors
+applösenord
 appmarknad
 appmarknaden
 appmarknadens
@@ -68172,6 +68189,7 @@ autofokusläge
 autofokusområde
 autofullständig
 autofullständighet
+autofyllning
 autofyllningsformulär
 autogenererade
 autogenererar
@@ -69910,6 +69928,8 @@ avflagat
 avflagnad
 avflagnade
 avflagnat
+avflagningsmärke
+avflagningsmärken
 avflytta
 avflyttad
 avflyttade
@@ -69929,6 +69949,14 @@ avflyttningens
 avflyttnings
 avfläta
 avflätning
+avflätningsläge
+avflätningslägen
+avflätningslägena
+avflätningslägenas
+avflätningslägens
+avflätningsläges
+avflätningsläget
+avflätningslägets
 avflöda
 avflöde
 avflöden
@@ -71658,6 +71686,7 @@ avkomsträtten
 avkomsträttens
 avkomsträtts
 avkomsts
+avkonfigurera
 avkonfigurerar
 avkonfigureras
 avkoppla
@@ -82168,6 +82197,7 @@ bandvagnars
 bandvagnen
 bandvagnens
 bandvagns
+bandvis
 bandvärden
 bandvävare
 bandvävning
@@ -99790,6 +99820,7 @@ bildbombs
 bildbrus
 bildbruset
 bildbrusets
+bildbuffertshämtning
 bildbyline
 bildbylinen
 bildbylinens
@@ -100140,6 +100171,7 @@ bildpunktsskalning
 bildpunktsströmning
 bildpunktsutsmetning
 bildraderna
+bildradsfilter
 bildredaktör
 bildredaktören
 bildredaktörens
@@ -100186,11 +100218,13 @@ bildruta
 bildrutan
 bildrutans
 bildrutas
+bildrutefrekvens
 bildrutnät
 bildrutor
 bildrutorna
 bildrutornas
 bildrutors
+bildrutsöverhoppning
 bildrättigheter
 bildrättigheterna
 bildrör
@@ -150153,6 +150187,7 @@ datakällafält
 datakällan
 datakällans
 datakällaprofil
+datakälleinformation
 datakällobjekt
 datakällor
 datakällorna
@@ -154206,6 +154241,7 @@ demofilmerna
 demofilmernas
 demofilmers
 demofilms
+demoförfrågan
 demograf
 demografen
 demografens
@@ -160422,6 +160458,9 @@ diskettstationerna
 diskettstationernas
 diskettstationers
 diskettstations
+diskfil
+diskfiler
+diskfilerna
 diskfördelning
 diskfördelningsmetoden
 diskgenomströmning
@@ -219313,6 +219352,7 @@ flyttalsrepresentation
 flyttalsutökning
 flyttalsvärde
 flyttalsvärden
+flyttalsöverflöden
 flyttande
 flyttandes
 flyttandet
@@ -265261,6 +265301,7 @@ gapflabbens
 gapflabbet
 gapflabbets
 gapflabbs
+gapfyllning
 gaphals
 gaphalsar
 gaphalsarna
@@ -281304,6 +281345,7 @@ grafits
 graflänk
 graflösning
 graflösningen
+grafmall
 grafmallarna
 grafolog
 grafologen
@@ -281328,6 +281370,7 @@ grafonomisk
 grafonomiska
 grafonomiskt
 grafredigerare
+grafregler
 grafritande
 grafritare
 grafritning
@@ -346946,6 +346989,7 @@ indatasträngen
 indataström
 indataströmmen
 indatatexterna
+indatavalidering
 indatavektorerna
 indatavikterna
 indatavärde
@@ -348634,6 +348678,7 @@ infektionssjukdoms
 infektiös
 infektiösa
 infektiöst
+inferens
 inferi
 inferioritet
 infernalisk
@@ -353201,6 +353246,8 @@ inmatningsnätet
 inmatningsområde
 inmatningsområden
 inmatningsplatserna
+inmatningspuls
+inmatningspulser
 inmatningspunkterna
 inmatningsriktning
 inmatningsriktningen
@@ -387958,6 +388005,7 @@ kassetternas
 kassetters
 kassettersättning
 kassetthölje
+kassettmappare
 kassettradio
 kassettradion
 kassettradions
@@ -405963,6 +406011,7 @@ koloreringars
 koloreringen
 koloreringens
 kolorerings
+kolorimetri
 kolorimetrisk
 kolorimetriska
 kolorimetriskt
@@ -409057,6 +409106,14 @@ komposit
 kompositen
 kompositens
 kompositer
+kompositering
+kompositeringar
+kompositeringarna
+kompositeringarnas
+kompositeringars
+kompositeringen
+kompositeringens
+kompositerings
 kompositerna
 kompositernas
 kompositers
@@ -426092,6 +426149,8 @@ kroma
 kromad
 kromade
 kromades
+kromakanal
+kromakanalen
 kromande
 kromar
 kromas
@@ -426104,6 +426163,7 @@ kromaternas
 kromaters
 kromatet
 kromatets
+kromaticitet
 kromatid
 kromatider
 kromatiderna
@@ -465451,6 +465511,7 @@ ljudupptagningars
 ljudupptagningen
 ljudupptagningens
 ljudupptagnings
+ljudutdata
 ljudutgång
 ljudutgången
 ljudutgångsbibliotek
@@ -477614,6 +477675,7 @@ läslistor
 läslistorna
 läslistornas
 läslistors
+läsljud
 läsljus
 läsljuset
 läsljusets
@@ -479633,8 +479695,10 @@ lågpassfilter
 lågpassfilters
 lågpassfiltren
 lågpassfiltrens
+lågpassfiltrering
 lågpassfiltret
 lågpassfiltrets
+lågpassutsmetning
 lågpastöriserad
 lågpastöriserade
 lågpastöriserat
@@ -491888,6 +491952,7 @@ maoriskt
 maoritärna
 map
 mapp
+mappa
 mappade
 mappar
 mappare
@@ -494588,6 +494653,7 @@ maskinvarors
 maskinvaruacceleration
 maskinvaruberoende
 maskinvarugräns
+maskinvaruljudkanal
 maskinvaruspecifikationerna
 maskinvarustöd
 maskinverkstad
@@ -518085,6 +518151,7 @@ monotype
 monotypisk
 monotypiska
 monotypiskt
+monoutgång
 monovalent
 monovalenta
 monoversion
@@ -531850,6 +531917,7 @@ målområdes
 målområdet
 målområdets
 måloperand
+målord
 målordnade
 målorienterad
 målorienterade
@@ -540712,6 +540780,8 @@ nedbringning
 nedbringningen
 nedbringningens
 nedbringnings
+nedbromsning
+nedbromsningar
 nedbrottad
 nedbrottade
 nedbrottat
@@ -573497,6 +573567,9 @@ omsadlingen
 omsadlingens
 omsadlings
 omsamplade
+omsamplare
+omsamplaren
+omsampling
 omsams
 omsatt
 omsatta
@@ -578075,6 +578148,7 @@ ordlista
 ordlistan
 ordlistans
 ordlistas
+ordlistefil
 ordlisteordning
 ordlistor
 ordlistorna
@@ -589068,6 +589142,7 @@ papperstussarnas
 papperstussars
 papperstussen
 papperstussens
+pappersvitt
 pappersåtervinning
 pappersåtervinningen
 pappersåtervinningens
@@ -604202,6 +604277,7 @@ platshållarbegränsningar
 platshållare
 platshållaren
 platshållarfiler
+platshållarigenkänning
 platshållarna
 platshållarobjekt
 platshållarramar
@@ -618892,6 +618968,7 @@ processrätts
 processrättslig
 processrättsliga
 processrättsligt
+processstatus
 processtabellinformation
 processteknisk
 processtekniska
@@ -634285,6 +634362,14 @@ radslutssignaler
 radslutssignalerna
 radslutssignalernas
 radslutssignalers
+radsprångsförskjutning
+radsprångsförskjutningar
+radsprångsförskjutningarna
+radsprångsförskjutningarnas
+radsprångsförskjutningars
+radsprångsförskjutningen
+radsprångsförskjutningens
+radsprångsförskjutnings
 radsträng
 radså
 radsådd
@@ -714021,6 +714106,7 @@ skuggningsläge
 skuggningslägen
 skuggningslägena
 skuggningsläget
+skuggningspass
 skuggningsrelaterade
 skuggningsspråk
 skuggnäva
@@ -747169,6 +747255,7 @@ spelfilmerna
 spelfilmernas
 spelfilmers
 spelfilms
+spelfixar
 spelflöjt
 spelfördelare
 spelfördelaren
@@ -757301,6 +757388,7 @@ standarder
 standarderna
 standardernas
 standarders
+standardfellogg
 standardfelutmatningen
 standardfilbeskrivare
 standardfilsökvägen
@@ -827720,6 +827808,7 @@ trackbackats
 trackbacken
 trackbackens
 trackbacks
+trackermusik
 tracktion
 trad
 traden
@@ -843276,6 +843365,7 @@ turbofart
 turbofarten
 turbofartens
 turbofarts
+turbofrekvens
 turbojetmotor
 turbojetmotorer
 turbojetmotorerna
@@ -869972,6 +870062,8 @@ utfärdad
 utfärdade
 utfärdades
 utfärdande
+utfärdandedatum
+utfärdandeland
 utfärdandes
 utfärdandet
 utfärdandets
@@ -892413,6 +892505,7 @@ vikningars
 vikningen
 vikningens
 viknings
+vikningsdistorsion
 viknäs
 vikon
 vikonar
@@ -929001,6 +929094,7 @@ zürichsjön
 åsidosättandet
 åsidosättandets
 åsidosättas
+åsidosättbar
 åsidosättbart
 åsidosätter
 åsidosättes
@@ -931139,6 +931233,8 @@ zürichsjön
 återlagda
 återlagt
 återlagts
+återlarmning
+återlarmningscykel
 återledare
 återljuda
 återljudande
@@ -932568,6 +932664,9 @@ zürichsjön
 åtgärdsremsan
 åtgärdsremsor
 åtgärdsremsorna
+åtgärdsslot
+åtgärdsslotar
+åtgärdsslothandtag
 åtgärdsspecifik
 åtgärdsspåret
 åtgärdsstarten

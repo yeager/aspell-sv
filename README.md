@@ -1,15 +1,48 @@
-# Swedish dictionary development fork of GNU Aspell
+# Swedish dictionary for GNU Aspell
 
-This fork preserves GNU Aspell and adds our Swedish dictionary work in
-[`swedish/`](swedish/README.md). The engine code is unchanged by this contribution.
+[Release 2026.12.17](https://github.com/yeager/aspell-sv/releases/tag/v2026.12.17)
+contains **945,869 explicit word forms**. This update adds 2,479 forms and
+removes 49. The dictionary lives in [swedish/](swedish/README.md) and works
+with the system Aspell engine. You do not need to rebuild GNU Aspell.
 
-The Swedish dictionary is [available as DEB and RPM packages](https://github.com/yeager/aspell-sv/releases), with reproducible conversion tools,
-local tests, Debian packaging and an RPM spec. Free compound joining is disabled
-because it accepted known misspellings. Correct unseen compounds may be rejected.
+## Install
 
-Upstream review: https://github.com/GNUAspell/aspell/issues/692
+Follow the repository setup instructions for your distribution, then install
+the package with the corresponding command.
 
----
+| Repository | Package | Command |
+| --- | --- | --- |
+| [Debian APT](https://yeager.github.io/debian-repo/) | Architecture-independent DEB | `sudo apt update && sudo apt install aspell-sv` |
+| [Fedora 44 RPM](https://yeager.github.io/rpm-repo/) | x86_64 | `sudo dnf install aspell-sv` |
+
+The DEB compiles the dictionary on installation. The RPM includes a native
+dictionary. The release also provides a source RPM and a dictionary-only
+source archive. In Ordverk, update the Swedish Aspell resource to build a
+private copy without changing the system installation.
+
+## Check spelling
+
+```sh
+printf '%s\n' nattåg natttåg äggula ägggula | aspell --lang=sv --encoding=utf-8 list
+```
+
+With a clean personal dictionary, only `natttåg` and `ägggula` should appear.
+Free compound joining is disabled to reduce false positives, so Aspell may
+flag valid compounds missing from the list.
+
+## Verify the dictionary
+
+Run `make -C swedish check` with Aspell and Python 3 installed. The tests
+compare every compiled form with the source list, check 4,340 reviewed
+forms and reject 1,483 deliberately misspelled triple-letter variants.
+See the [dictionary guide](swedish/README.md) for conversion instructions,
+language policy and licenses, and the [changelog](swedish/CHANGELOG.md)
+for release history.
+
+This is an independent dictionary project. The upstream engine is unchanged.
+See [GNU Aspell issue 692](https://github.com/GNUAspell/aspell/issues/692).
+
+## Upstream GNU Aspell build notes
 
 This is the Git repository for GNU Aspell.
 

@@ -1,5 +1,11 @@
 # Changes
 
+## 2026.12.17
+
+- Add 2,479 reviewed Swedish forms and remove 49 entries.
+- Synchronize spelling evidence with hunspell-sv bc9d15a.
+- Test all 945,869 compiled forms and 1,483 triple-letter errors.
+
 ## 2026.11.23-rc1
 
 - Refresh the Aspell word list from hunspell-sv at 2abdb04.

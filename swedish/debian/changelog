@@ -1,3 +1,9 @@
+aspell-sv (2026.12.17-1) unstable; urgency=medium
+
+  * Add reviewed Swedish forms and test triple-letter errors.
+
+ -- Daniel Nylander <github@danielnylander.se>  Thu, 17 Dec 2026 20:37:00 +0100
+
 aspell-sv (2026.11.23~rc1-1) unstable; urgency=medium
 
   * Refresh the exported Swedish dictionary from hunspell-sv 2abdb04.

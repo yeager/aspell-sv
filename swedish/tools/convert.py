@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Conservative conversion for the inspected hunspell-sv affix format.
-Usage: python3 convert.py HUNSPELL_SOURCE ASPELL_SOURCE OUTPUT_DIRECTORY
+Usage: python3 convert.py HUNSPELL_SOURCE ASPELL_SOURCE OUTPUT_DIRECTORY PREVIOUS_WORD_LIST
 Requires aspell, word-list-compress and libhunspell 1.7.
 """
-import collections, ctypes, ctypes.util, json, pathlib, re, shutil, subprocess, sys
+import hashlib, collections, ctypes, ctypes.util, json, pathlib, re, shutil, subprocess, sys
 from check_language_policy import validate
 
-hun, old, out = map(lambda s: pathlib.Path(s).resolve(), sys.argv[1:])
+hun, old, out, previous = map(lambda s: pathlib.Path(s).resolve(), sys.argv[1:])
 package = pathlib.Path(__file__).resolve().parents[1]
 catalogue = json.loads((package/'docs/swedish-rules.json').read_text())
 corrections = json.loads((hun/'lexical-corrections.json').read_text())['corrections']
@@ -61,12 +61,19 @@ for line in rows[1:]:
 # Every entry must still pass Hunspell; this does not enable free compounding.
 reviewed_path = hun/'test-words.txt'
 reviewed = set(reviewed_path.read_text().split()) if reviewed_path.exists() else set()
-candidates.update(reviewed)
+reviewed_forms = set((package/'tests/reviewed-forms-20261217.txt').read_text().splitlines())
+reviewed_forms.update((package/'tests/additional-forms.txt').read_text().splitlines())
+candidates.update(reviewed | reviewed_forms)
 accepted = {w for w in candidates-forbidden if lib.Hunspell_spell(handle, w.encode())}
 lib.Hunspell_destroy(handle)
+if reviewed_forms - accepted:
+    raise ValueError(f'Unverified forms: {sorted(reviewed_forms-accepted)[:20]}')
 raw = subprocess.run(['word-list-compress', 'd'], input=(old/'sv.cwl').read_bytes(), capture_output=True, check=True).stdout
 baseline = set(raw.decode('iso8859-1').splitlines())
+# Selection constraint for the exported word list. Never rewrite codes or names.
 merged = (baseline | accepted) - forbidden
+triples = {word for word in merged if re.search(r'([^\W\d_])\1\1', word.casefold())}
+merged -= triples
 # Keep Aspell's existing Swedish charset. Record every excluded word.
 usable, excluded = set(), []
 for word in sorted(merged):
@@ -82,7 +89,16 @@ for word in sorted(merged):
         excluded.append(word)
         continue
     usable.add(word)
-for filename, words in [('merged.txt', usable), ('excluded.txt', excluded)]:
+# Only admit reviewed additions. Hunspell accepts many product names and codes.
+previous_hash = json.loads((package/'source-sha256.json').read_text())['previous.wl']
+if hashlib.sha256(previous.read_bytes()).hexdigest() != previous_hash:
+    raise ValueError('Previous word list checksum mismatch')
+prior = set(previous.read_text().splitlines())
+pending = usable - prior - reviewed_forms
+usable -= pending
+if not reviewed_forms <= usable:
+    raise ValueError('Reviewed forms missing from export')
+for filename, words in [('pending.txt', pending), ('merged.txt', usable), ('excluded.txt', excluded)]:
     (out/filename).write_text('\n'.join(sorted(words))+'\n')
 for filename in ['sv.dat', 'sv_phonet.dat']:
     shutil.copy2(old/filename, out/filename)
@@ -101,6 +117,6 @@ for name, words in [('sv', usable), ('sv-baseline', baseline)]:
     if set(dumped.stdout.splitlines()) != set(words):
         raise RuntimeError('Compiled dictionary differs from exported words: ' + name)
 (out/'sv.multi').write_text('add sv.rws\n')
-stats = {'hunspell_commit': subprocess.check_output(['git', '-C', str(hun), 'rev-parse', 'HEAD'], text=True).strip(), 'hunspell_entries':len(rows)-1,'aspell_original_forms':len(baseline),'hunspell_generated_candidates':len(candidates),'hunspell_validated_forms':len(accepted),'merged_exported_forms':len(usable),'new_vs_original':len(usable-baseline),'excluded_forms':len(excluded),'original_forms_excluded':len(baseline-usable),'reviewed_corrections':len(reviewed_forbidden),'reviewed_legacy_forms_excluded':len(baseline & reviewed_forbidden)}
+stats = {'added_forms':len(usable-prior),'removed_forms':len(prior-usable),'pending_forms':len(pending),'reviewed_forms':len(reviewed_forms),'excluded_triples':len(triples),'hunspell_commit': subprocess.check_output(['git', '-C', str(hun), 'rev-parse', 'HEAD'], text=True).strip(), 'hunspell_entries':len(rows)-1,'aspell_original_forms':len(baseline),'hunspell_generated_candidates':len(candidates),'hunspell_validated_forms':len(accepted),'merged_exported_forms':len(usable),'new_vs_original':len(usable-baseline),'excluded_forms':len(excluded),'original_forms_excluded':len(baseline-usable),'reviewed_corrections':len(reviewed_forbidden),'reviewed_legacy_forms_excluded':len(baseline & reviewed_forbidden)}
 (out/'stats.json').write_text(json.dumps(stats, indent=2)+'\n')
 print(json.dumps(stats, indent=2))

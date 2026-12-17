@@ -3,7 +3,7 @@
 This fork preserves GNU Aspell and adds our Swedish dictionary work in
 [`swedish/`](swedish/README.md). The engine code is unchanged by this contribution.
 
-The Swedish dictionary is a **preview**, with reproducible conversion tools,
+The Swedish dictionary is [available as DEB and RPM packages](https://github.com/yeager/aspell-sv/releases), with reproducible conversion tools,
 local tests, Debian packaging and an RPM spec. Free compound joining is disabled
 because it accepted known misspellings. Correct unseen compounds may be rejected.
 

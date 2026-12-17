@@ -3,12 +3,12 @@
 
 Name:           aspell-sv
 Epoch:          50
-Version:        2026.11.23
-Release:        0.1.rc1%{?dist}
-Summary:        Swedish dictionary preview for GNU Aspell
+Version:        2026.12.17
+Release:        1%{?dist}
+Summary:        Swedish dictionary for GNU Aspell
 License:        GPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only
 URL:            https://github.com/yeager/aspell-sv
-Source0:        %{url}/releases/download/sv-v%{version}-rc1/aspell-sv-%{version}.tar.gz
+Source0:        %{url}/releases/download/v%{version}/aspell-sv-%{version}.tar.gz
 BuildRequires:  aspell
 BuildRequires:  aspell-devel
 BuildRequires:  python3
@@ -17,7 +17,7 @@ Requires:       aspell%{?_isa} >= 0.60.8
 
 %description
 Swedish word forms derived from the original Aspell list and an expanded
-Hunspell source. This preview disables free compound joining to avoid known
+Hunspell source. This dictionary disables free compound joining to avoid known
 false positives. Correct unseen compounds may therefore be rejected.
 
 %prep
@@ -41,6 +41,9 @@ make check
 %{_libdir}/aspell-0.60/sv_phonet.dat
 
 %changelog
+* Thu Dec 17 2026 Daniel Nylander <github@danielnylander.se> - 50:2026.12.17-1
+- Add reviewed Swedish forms and test triple-letter errors
+
 * Mon Nov 23 2026 Daniel Nylander <github@danielnylander.se> - 50:2026.11.23-0.1.rc1
 - Refresh the dictionary from hunspell-sv 2abdb04
 

@@ -1,3 +1,5 @@
+> Historical prototype notes. See [README](README.md) for the current release.
+
 # Svensk Aspell – lokal konverteringsprototyp
 
 Hunspell-ordlistan kan användas för att utöka Aspells svenska ordbok.

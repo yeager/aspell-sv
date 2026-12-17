@@ -1,0 +1,48 @@
+name: Swedish dictionary packages
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['swedish/**', '.github/workflows/swedish-packages.yml']
+permissions:
+  contents: read
+jobs:
+  deb:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    steps:
+      - run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y build-essential debhelper dictionaries-common-dev aspell python3 git ca-certificates
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          cd swedish
+          dpkg-buildpackage -us -uc -b
+          cd ..
+          apt-get install -y ./aspell-sv_*.deb
+          python3 swedish/tests/check_dictionary.py
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: deb
+          path: aspell-sv_*.deb
+  rpm:
+    runs-on: ubuntu-24.04
+    container: fedora:44
+    steps:
+      - run: dnf install -y rpm-build aspell aspell-devel python3 make git tar gzip
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p dist /tmp/rpmbuild/SOURCES
+          spec=swedish/packaging/rpm/aspell-sv.spec
+          version=$(awk '/^Version:/ {print $2}' "$spec")
+          git archive --prefix=aspell-sv-$version/ --format=tar.gz -o dist/aspell-sv-$version.tar.gz HEAD:swedish
+          cp dist/*.tar.gz /tmp/rpmbuild/SOURCES/
+          rpmbuild --define '_topdir /tmp/rpmbuild' -ba "$spec"
+          dnf install -y /tmp/rpmbuild/RPMS/*/*.rpm
+          python3 swedish/tests/check_dictionary.py
+          cp /tmp/rpmbuild/RPMS/*/*.rpm /tmp/rpmbuild/SRPMS/*.rpm dist/
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: rpm
+          path: dist/

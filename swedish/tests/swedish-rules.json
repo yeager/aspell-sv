@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-09-21",
+  "date": "2026-12-09",
   "scope": "Modern svensk standardskrift, med uttryckligt angivna varianter och stilskillnader.",
   "warning": "Urval för feldiagnostik; inte heltäckande grammatik eller representativt kvalitetsmått.",
   "cases": [
@@ -2425,7 +2425,7 @@
       "scope": "word",
       "text": "fjärresursen",
       "expected_accept": true,
-      "basis": "Egen granskning av poster med tre lika konsonanter; korrekt motform kontrolleras separat.",
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ]
@@ -2502,7 +2502,7 @@
       "scope": "word",
       "text": "fjärrresursen",
       "expected_accept": false,
-      "basis": "Egen granskning av poster med tre lika konsonanter; korrekt motform kontrolleras separat.",
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ]
@@ -2657,6 +2657,523 @@
       "sources": [
         "https://www.isof.se/download/18.5409ff0518d54a4bbada3de/1706690111224/L%C3%A4rarhandledning-Snabba-skrivregler2.pdf",
         "https://sprakochfolkminnen.diva-portal.org/smash/get/diva2:1136028/FULLTEXT02.pdf"
+      ]
+    },
+    {
+      "id": "T235",
+      "rule": "R36",
+      "scope": "word",
+      "text": "produktions-CT",
+      "expected_accept": true,
+      "basis": "Tillämpning av Språkrådets regel för initialförkortningar i sammansättningar.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/30528"
+      ]
+    },
+    {
+      "id": "T236",
+      "rule": "R36",
+      "scope": "word",
+      "text": "last-CT",
+      "expected_accept": true,
+      "basis": "Tillämpning av Språkrådets regel för initialförkortningar i sammansättningar.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/30528"
+      ]
+    },
+    {
+      "id": "T237",
+      "rule": "R37",
+      "scope": "word",
+      "text": "timerläge",
+      "expected_accept": true,
+      "basis": "Tillämpning av Språkrådets huvudregel att sammansättningar skrivs ihop.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T238",
+      "rule": "R37",
+      "scope": "word",
+      "text": "utomhusläge",
+      "expected_accept": true,
+      "basis": "Eget Home Assistant UI-sammansättning: svenskt adverbial + läge skrivs ihop.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T239",
+      "rule": "R37",
+      "scope": "word",
+      "text": "fallkolv",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T240",
+      "rule": "R37",
+      "scope": "word",
+      "text": "fallkolven",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T241",
+      "rule": "R37",
+      "scope": "word",
+      "text": "fallkolv.",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T242",
+      "rule": "R37",
+      "scope": "word",
+      "text": "tangentnedhållning",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T243",
+      "rule": "R37",
+      "scope": "word",
+      "text": "tangentnedhållningshändelser",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T244",
+      "rule": "R37",
+      "scope": "word",
+      "text": "uppsläppt",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T245",
+      "rule": "R37",
+      "scope": "word",
+      "text": "uppsläppt",
+      "expected_accept": true,
+      "basis": "Verifierad Home Assistant-terminologi för fallkolv och tangenternas nedhållnings-/uppsläppningstillstånd.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T250",
+      "rule": "R37",
+      "scope": "word",
+      "text": "datapunkttyp",
+      "expected_accept": true,
+      "basis": "Granskad svensk KNX-term: datapunkt + typ, med vanliga böjningsformer.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T251",
+      "rule": "R37",
+      "scope": "word",
+      "text": "datapunkttypen",
+      "expected_accept": true,
+      "basis": "Granskad svensk KNX-term: datapunkt + typ, med vanliga böjningsformer.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T252",
+      "rule": "R37",
+      "scope": "word",
+      "text": "datapunkttyper",
+      "expected_accept": true,
+      "basis": "Granskad svensk KNX-term: datapunkt + typ, med vanliga böjningsformer.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T253",
+      "rule": "R37",
+      "scope": "word",
+      "text": "datapunkttyperna",
+      "expected_accept": true,
+      "basis": "Granskad svensk KNX-term: datapunkt + typ, med vanliga böjningsformer.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T254",
+      "rule": "R37",
+      "scope": "word",
+      "text": "aliaset",
+      "expected_accept": true,
+      "basis": "Böjningsform av det etablerade svenska substantivet alias.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T255",
+      "rule": "R37",
+      "scope": "word",
+      "text": "aliasen",
+      "expected_accept": true,
+      "basis": "Böjningsform av det etablerade svenska substantivet alias.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T256",
+      "rule": "R37",
+      "scope": "word",
+      "text": "aliaser",
+      "expected_accept": true,
+      "basis": "Böjningsform av det etablerade svenska substantivet alias.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T257",
+      "rule": "R37",
+      "scope": "word",
+      "text": "aliaserna",
+      "expected_accept": true,
+      "basis": "Böjningsform av det etablerade svenska substantivet alias.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T258",
+      "rule": "R37",
+      "scope": "word",
+      "text": "Gemini-modeller",
+      "expected_accept": true,
+      "basis": "Home Assistant UI-sammansättning med produktnamnet Gemini.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T259",
+      "rule": "R37",
+      "scope": "word",
+      "text": "Gemini-modellerna",
+      "expected_accept": true,
+      "basis": "Home Assistant UI-sammansättning med produktnamnet Gemini.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+      ]
+    },
+    {
+      "id": "T260",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddbox",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T261",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxen",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T262",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxar",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T263",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxarna",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T264",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxens",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T265",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordosering",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T266",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringen",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T267",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringar",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T268",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringarna",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T269",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringens",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T270",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserad",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
+    },
+    {
+      "id": "T271",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserat",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
+    },
+    {
+      "id": "T272",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserade",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
+    },
+    {
+      "id": "T273",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskod",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T274",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoden",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T275",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoder",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T276",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoderna",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T277",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskodens",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T278",
+      "rule": "R01",
+      "scope": "word",
+      "text": "kylflänstemperatur",
+      "expected_accept": true,
+      "basis": "Sammansättning av kylfläns och temperatur; svensk teknisk manual för växelriktare beskriver kylflänsens temperatur.",
+      "sources": [
+        "https://assets.danfoss.com/documents/273304/BC361182955783sv-000301.pdf#page=67"
+      ]
+    },
+    {
+      "id": "T279",
+      "rule": "R01",
+      "scope": "word",
+      "text": "modultemperatur",
+      "expected_accept": true,
+      "basis": "Svensk teknisk manual använder termen modultemperatur för en temperaturmätning.",
+      "sources": [
+        "https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11"
+      ]
+    },
+    {
+      "id": "T280",
+      "rule": "R01",
+      "scope": "word",
+      "text": "flakskydd",
+      "expected_accept": true,
+      "basis": "Etablerad svensk benämning på skydd för pickupflak.",
+      "sources": [
+        "https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4"
+      ]
+    },
+    {
+      "id": "T281",
+      "rule": "R01",
+      "scope": "word",
+      "text": "Powershare",
+      "expected_accept": true,
+      "basis": "Teslas officiella produktstavning.",
+      "sources": [
+        "https://www.tesla.com/support/powershare"
+      ]
+    },
+    {
+      "id": "T282",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärrresurser",
+      "expected_accept": false,
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "id": "T283",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärresurser",
+      "expected_accept": true,
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "id": "T284",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärrresurserna",
+      "expected_accept": false,
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "id": "T285",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärresurserna",
+      "expected_accept": true,
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
       ]
     }
   ]

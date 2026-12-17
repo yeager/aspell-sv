@@ -12,7 +12,13 @@
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ],
-      "dictionary_scope": "word"
+      "dictionary_scope": "word",
+      "evidence_sources": [
+        "https://assets.danfoss.com/documents/273304/BC361182955783sv-000301.pdf#page=67",
+        "https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11",
+        "https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4",
+        "https://www.tesla.com/support/powershare"
+      ]
     },
     {
       "id": "R02",
@@ -434,6 +440,34 @@
       "sources": [
         "https://sprakochfolkminnen.diva-portal.org/smash/get/diva2:1136028/FULLTEXT02.pdf",
         "https://svenska.se/saol/?hv=xnr464207"
+      ],
+      "dictionary_scope": "word"
+    },
+    {
+      "id": "R36",
+      "title": "Sammansättningar med initialförkortning",
+      "layer": "ordbildning och stavning",
+      "explanation": "När en initialförkortning ingår som led i en sammansättning sätts bindestreck mellan förkortningen och det andra ledet.",
+      "caution": "Regeln gäller sammansättningar med initialförkortningar och ska inte överföras till namn eller etablerade ord som följer andra mönster.",
+      "action": "Behåll bindestrecket i granskade sammansättningar med initialförkortningar.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/30528"
+      ],
+      "dictionary_scope": "word"
+    },
+    {
+      "id": "R37",
+      "title": "Svenska sammansättningar skrivs normalt ihop",
+      "layer": "ordbildning",
+      "explanation": "Huvudregeln är att svenska sammansättningar skrivs ihop till ett ord; bindestreck används i särskilda fall när det underlättar läsningen eller enligt regler för förkortningar.",
+      "caution": "Bedöm etablerade skrivsätt, betydelse och läsbarhet för den enskilda sammansättningen.",
+      "action": "Godta granskade svenska sammansättningar som följer huvudregeln.",
+      "sources": [
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf",
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/",
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf",
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf",
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
       ],
       "dictionary_scope": "word"
     }

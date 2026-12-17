@@ -1,13 +1,28 @@
-# Swedish Aspell dictionary preview
+# Swedish Aspell dictionary 2026.12.17
 
 This directory contains a standalone Swedish dictionary distribution for Aspell.
 It uses the system Aspell engine without modifying the engine itself.
 
-The list contains 943,439 explicit forms from aspell-sv-0.51-0 and the pinned
+The list contains 945,869 explicit forms from aspell-sv-0.51-0 and the pinned
 hunspell-sv revision recorded in stats.json. Free compound joining is disabled
 because it accepted known misspellings. Valid unseen compounds can therefore
-be rejected; this preview is not equivalent to Hunspell's compound grammar.
-4,380 candidates were excluded for character/format reasons.
+be rejected; this dictionary is not equivalent to Hunspell's compound grammar.
+4,493 candidates were excluded for character/format reasons.
+
+## Release and installation
+
+Install the aspell-sv package from the [APT repository](https://yeager.github.io/debian-repo/)
+or the [RPM repository](https://yeager.github.io/rpm-repo/).
+[Release files](https://github.com/yeager/aspell-sv/releases/tag/v2026.12.17)
+include the dictionary sources, DEB, Fedora 44 x86_64 RPM and source RPM.
+
+This release adds 2,479 forms and removes 49. All 4,340 reviewed forms
+must pass Hunspell and Aspell. The review combines 4,200 forms from Swedish
+translations and 140 additional technical terms and inflections. Existing
+names remain in the base vocabulary. The standalone brand Powershare (T281)
+is excluded from this export and tested separately. The export excludes
+triple letters even in names and vowels as a project selection criterion.
+Tests reject 1,483 deliberately misspelled forms.
 
 ## Build and test
 
@@ -27,11 +42,13 @@ installation and is Architecture: all.
 
 Obtain https://ftp.gnu.org/gnu/aspell/dict/sv/aspell-sv-0.51-0.tar.bz2 and
 https://github.com/yeager/hunspell-sv at commit
-2abdb04a587a0a8f32ed64c39e20bd21c9e6c8fd. Verify source-sha256.json, unpack,
+bc9d15a6251ee2404e05686859c23e219268e6f4. Verify source-sha256.json, unpack,
 and run:
 
-    python3 tools/convert.py /path/to/hunspell-sv /path/to/aspell-sv-0.51-0 /tmp/converted
-    python3 tools/validate.py /path/to/hunspell-sv /tmp/converted
+    git show 8c251dd7f8a961116ee2426c7141c2e398cd71e2:swedish/sv.wl > /tmp/previous.wl
+    python3 tools/convert.py /path/to/hunspell-sv /path/to/aspell-sv-0.51-0 /tmp/converted /tmp/previous.wl
+    cmp sv.wl /tmp/converted/merged.txt
+    python3 tools/validate.py /path/to/hunspell-sv
 
 The exported merged.txt is this distribution's sv.wl. The package's sv.dat
 additionally declares data-encoding utf-8 for install-time hash generation.
@@ -44,7 +61,7 @@ Debian/Ubuntu: `dpkg-buildpackage -b -us -uc` with debhelper-compat 13,
 dictionaries-common-dev, aspell, make and Python 3 installed.
 
 RPM/Fedora: use packaging/rpm/aspell-sv.spec with a tarball of this directory
-named aspell-sv-2026.11.23.tar.gz. The native-architecture RPM depends on
+named aspell-sv-2026.12.17.tar.gz. The native-architecture RPM depends on
 Aspell and installs in its dictionary directory. An SRPM permits other
 architectures to rebuild the same source.
 
@@ -59,7 +76,7 @@ are provided under LGPL 3. The source inventories do not establish a complete
 rights audit for every lexical input, nor resolve combined redistribution
 terms. Formal distribution acceptance requires that separate review.
 
-This is an unsigned third-party preview, not an official GNU or distribution
+This is a third-party dictionary, not an official GNU or distribution
 release. Upstream review: https://github.com/GNUAspell/aspell/issues/692
 
 ## Swedish consonant deletion
@@ -79,7 +96,7 @@ Follow the [language policy](docs/sprakpolicy.md) and
 and inflection evidence in accordance with Språkrådet's guidance. The numerical
 style advice is contextual; there is no automatic cutoff at nine, ten or twelve.
 
-The conversion applies the 17 entries in lexical-corrections.json to both
+The conversion applies the 29 entries in lexical-corrections.json to both
 source lists, removing nine misspellings from the legacy input. These are
 reviewed word-level corrections, not a general character replacement rule.
 The converter validates their evidence against the bundled rule catalogue
@@ -88,10 +105,10 @@ source pin. `make check` validates the catalogue, corrections and context/word
 boundary offline. These checks do not replace review of the source wording.
 
 The rule catalogue, language policy, examples and policy validator are copied
-from [hunspell-sv at 2abdb04](https://github.com/yeager/hunspell-sv/tree/2abdb04a587a0a8f32ed64c39e20bd21c9e6c8fd).
-The lexical-corrections.json source remains unchanged.
+from [hunspell-sv at bc9d15a](https://github.com/yeager/hunspell-sv/tree/bc9d15a6251ee2404e05686859c23e219268e6f4).
+The correction list follows the same revision.
 
 Package checks use libaspell directly for 201 accepted and 49 rejected whole
-words, the 187 sourced word cases, and compare every compiled form with sv.wl.
+words, 233 sourced word cases, and compare every compiled form with sv.wl.
 Grammar and style examples are documented separately; word acceptance does
 not validate a sentence.

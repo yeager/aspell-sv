@@ -1,8 +1,11 @@
 {
   "aspell-sv-0.51-0.tar.bz2": "9b70573c9c8cf76f5cdb6abcdfb834a754bbaa1efd7d6f57f47b8a91a19c5c0a",
-  "sv_SE.aff": "97fc1a3cd998f62ba48366ac13398b919a17e991cb69115fa60bb861093406b9",
-  "sv_SE.dic": "963720c729fcc05911bf9544113adbb6ecdfa3760ec6e328c77b4ebc853074d0",
-  "test-words.txt": "ab695f5fbd147ecd5616f62024500e473bf249584c21bc27be903c16df76f1b2",
-  "lexical-corrections.json": "f2c5534bfbf5e463eada1d8089052441bd3e23a123202f17ac75ff7f69ba847a",
-  "tests/swedish-rules.json": "5f172ba40c2e5ccdfb0777af8243872871ab27e8f26c4e96a689a4921a3372f8"
+  "sv_SE.aff": "745c872118e5e6500f631c0945816dcc6898d4169d37787c955ed16b20987fb7",
+  "sv_SE.dic": "8672f10aa0d5f9261f37cc9c513739b0ca5039562a92ff94c40497427cc49504",
+  "test-words.txt": "d718906732a75dfa2f963df366b2586cbef89e67733294ee28df77736516594f",
+  "lexical-corrections.json": "4212429eb69aa2e54f8e98bd2be2a20788ba897a09ade1469e8bd1771b3585df",
+  "tests/swedish-rules.json": "8a86121631226e7cddcaff0f767933d29ffb971404019de68a53b066ad66fc92",
+  "previous.wl": "160741b4d31192ab418eaecaf0ec693fa4e21cff6ffb30e419b38b3b21e5b1eb",
+  "tests/additional-forms.txt": "d7f24398833dbff37d809cdc0d674d0e0c80f1274c4639fd5c89558cd514285c",
+  "tests/reviewed-forms-20261217.txt": "08f40bc353db6d9e9ccd17e7637650cf381abf35ee5d5bbf36a5e8efda3191a2"
 }

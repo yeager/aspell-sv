@@ -69,6 +69,8 @@
 1
 1080p
 16V
+17TRACK
+17TRACK-API:t
 1:a
 1:an
 1:ans
@@ -78,6 +80,10 @@
 1:ornas
 1:ors
 2
+2026-12-09
+2026-12-11.
+24-timmarsformat
+24-timmarsmedelvärde
 2:a
 2:an
 2:ans
@@ -89,6 +95,7 @@
 2d
 2d-
 3
+30-minuterstimer
 3:a
 3:an
 3:ans
@@ -140,6 +147,7 @@
 5:orna
 5:ornas
 5:ors
+5V
 5g
 5g-
 6
@@ -202,7 +210,6 @@ A5-
 A6
 A6-
 AA-
-AAA-
 AB-
 ABB-
 ABBA-
@@ -284,6 +291,7 @@ BBC3-
 BBC4
 BBC4-
 BDSM-
+BH1750
 BH:
 BK-
 BMI-
@@ -297,6 +305,9 @@ BSE-
 BUP-
 BVC-
 Baby Semp
+Base64
+Base64-kodad
+Base64-kodade
 Boda Borg
 Boda Borgs
 BrB-
@@ -321,6 +332,11 @@ CNC-
 CNN-
 CO2
 CO2-
+CO₂
+CO₂-halt
+CO₂-halten
+CO₂-sensor
+CO₂-sensorn
 CP-
 CSN-
 CSR-
@@ -334,12 +350,17 @@ Ceauşescu
 Ceauşescus
 Center Syd
 Center Syds
+Chess960
 Chişinău
 Chişinăus
 Coca-Cola-
 Cola-
 Com Hem
 Com Hems
+Control4
+Control4-konto
+Control4-styrenhet
+D7
 DAC-
 DC-
 DDR-
@@ -417,6 +438,8 @@ ETA-
 ETC-
 EU-
 EWK-
+Elk-M1
+Elk-M1-användaren
 Erdoğan
 Erdoğans
 Erdős
@@ -463,6 +486,8 @@ GHz-
 GI-
 GIF-
 GIIPS-
+GIOŚ-server
+GIOŚ-servern
 GIS-
 GM-
 GMO-
@@ -529,6 +554,7 @@ ICC-
 ICT-
 ID-
 IDG-
+IDrive-e2
 IE8
 IE8-
 IE9
@@ -596,6 +622,8 @@ J20-lagens
 J20-laget
 J20-lagets
 J20-lags
+J2000
+J2000.0
 JC-
 JK-
 JMK-
@@ -609,10 +637,15 @@ Janáčeks
 Jarosław
 Jarosławs
 Jas-
+Jinja2-mall
+Jinja2-mallar
+Jinja2-mallarna
+Jinja2-mallen
 Jiří
 JämO-
 KBT-
 KD-
+KD101
 KDU-
 KF-
 KFF-
@@ -622,6 +655,9 @@ KGB-
 KI-
 KKP-
 KKV-
+KLF200
+KLF200-gateway
+KLF200-gatewayen
 KPI-
 KPMG-
 KPML-
@@ -639,6 +675,18 @@ Kostelić
 Kostelićs
 Kumla-
 Kungens Kurva
+L1
+L1-effekt
+L1-spänning
+L1-ström
+L2
+L2-effekt
+L2-spänning
+L2-ström
+L3
+L3-effekt
+L3-spänning
+L3-ström
 LAS-
 LBU-
 LCD-
@@ -660,11 +708,16 @@ LU-
 LUF-
 LVM-
 LVU-
+LX200
 Leoš
 LiU-
 LibreOffice-
 Liepāja
 Liepājas
+Life360
+Life360-integrationen
+Life360-integrationsposter
+Life360-integrationsposterna
 Lockerbie-
 Lukić
 Lukićs
@@ -771,11 +824,16 @@ PHP-
 PKK-
 PKU-
 PLO-
+PM0
+PM1
+PM10
+PM2
+PM4
+PM5
 PM:
 PMS-
 PNR-
 PPM-
-PPP-
 PR-
 PRO-
 PRT-
@@ -796,8 +854,16 @@ PSSA-
 PT:
 PTK-
 PTS-
+PTS200
 PUB-
 PV-
+PV1
+PV1-effekt
+PV1-laddningsspänning
+PV1-spänning
+PV1-ström
+PV2-effekt
+PV2-spänning
 Petrović
 Petrovićs
 Plzeň
@@ -821,12 +887,23 @@ RGB-
 RIF-
 RISC-
 RPS-
+RS485-buss
+RS485-bussen
+RS485-port
+RS485-porten
 RTL-
+RX0
+RX1
+RX2
+RX3
 Rai-
+Rain Bird
+Rain Bird-styrenhet
 Ray-Ban-
 Red Bull
 Red Bulls
 Rh-
+S3-kompatibel
 SAAB-
 SABO-
 SAC-
@@ -850,6 +927,7 @@ SEB-
 SEMAFO-
 SEO-
 SF-
+SG Ready
 SGI-
 SHL-
 SJ-
@@ -916,6 +994,7 @@ Sport1-
 Stadium-
 Stanisław
 Stanisławs
+Surveillance Station
 SvD-
 SvFF-
 SvP-
@@ -923,14 +1002,21 @@ SvT-
 Szymański
 Szymańskis
 SÄPO-
+T1
+T12
+T2
 T9
 T9-
 TCO-
 TEI-
 TFF-
+TR-064
+TR-064-API:t
 TRIPS-
+TS100
 TT-
 TTIP-
+TTS-
 TV1
 TV1-
 TV10
@@ -961,6 +1047,11 @@ TV8-
 TV8:s
 TV:
 TWAR-
+TX0
+TX1
+TXA0
+TXA1
+Tami4-appen
 Tele2
 Tele2-
 Tele2:s
@@ -986,6 +1077,11 @@ UVA-
 UVB-
 Uefa-
 Unesco-
+V1-API
+V1-API:t
+V2
+V2-brygga
+V2-bryggor
 V6
 V6-
 V65
@@ -1006,6 +1102,7 @@ VH-1
 VIP-
 VK-
 VM-
+VO2
 VPN-
 VSK-
 VU-
@@ -1025,6 +1122,10 @@ Wii-
 Wisła
 Wrocław
 Wrocławs
+X10
+X10-enheter
+X10-huskod
+X10-huskoden
 X2000
 X2000-
 Xeon-
@@ -1033,6 +1134,7 @@ YPG-
 York-
 ZTV-
 Zara-
+Zigbee2MQTT
 a-
 aaggâšjävri
 abborr-
@@ -1474,6 +1576,11 @@ döv-
 dąbiesjön
 e-
 e-brev-
+e2
+e2-lagringsbehållare
+e2-slutpunkt
+e2-slutpunkten
+e2:s
 e3-mässa
 e3-mässan
 eau-de-vie-
@@ -1878,6 +1985,9 @@ glöd-
 gnu-
 gnäll-
 go-
+go2rtc
+go2rtc-instansen
+go2rtc-servern
 god afton
 god eftermiddag
 god förmiddag
@@ -2234,6 +2344,9 @@ intim-
 intro-
 inäkboğan
 ip-tv-
+iperf3
+iperf3-server
+iperf3-servern
 ipv4
 ipv4-
 ipv6
@@ -2554,8 +2667,8 @@ lego-
 legym-
 lek-
 ler-
+leverantörsapp-
 lgrsär11
-lic. 
 lie-
 liftar-
 lignin-
@@ -2928,7 +3041,7 @@ näst vanligast
 näst vanligaste
 näst äldst
 näst äldsta
-näst äldste 
+näst äldste
 näst-
 nästa gång
 nät-
